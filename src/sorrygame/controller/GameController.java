@@ -8,7 +8,6 @@ import sorrygame.model.cards.Card;
 import sorrygame.view.GameView;
 
 public class GameController {
-
     //attributes
     private Board board;
     private Player[] players;
@@ -27,8 +26,8 @@ public class GameController {
     public void initializeGame() {}
     public Card drawCard() {return null;}
     public void handleMove(Pawn pawn) {}
-    public void handleSwap(Pawn ownPawn, Pawn opponentPawn) {}
-    public void handleSplitMove(Pawn firstPawn, int firstSteps, Pawn secondPawn, int secondSteps) {}
+    public void handleSwap(Pawn ownPawn, Pawn oppPawn) {}
+    public void handleSplitMove(Pawn pawn1, int steps1, Pawn pawn2, int steps2) {}
     public void fold() {}
     public boolean checkFold() {return false;}
     public boolean hasAnyLegalMove() {return false;}

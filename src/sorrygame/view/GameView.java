@@ -5,6 +5,7 @@ import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.JTextArea;
+
 import sorrygame.model.Board;
 import sorrygame.model.Player;
 import sorrygame.model.cards.Card;

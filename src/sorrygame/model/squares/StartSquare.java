@@ -1,4 +1,11 @@
 package sorrygame.model.squares;
 
-public class StartSquare {
+import sorrygame.model.GameColor;
+
+public class StartSquare extends Square {
+    //constructor
+    public StartSquare(int position, GameColor ownerColor) {
+        super(position, ownerColor, ownerColor);
+    }
+
 }

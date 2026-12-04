@@ -33,7 +33,7 @@ public class Board {
     public boolean canStartPawn(Pawn pawn) {return false;}
     public void movePawn(Pawn pawn, Square destination) {}
     public void sendPawnToStart(Pawn pawn) {}
-    public void swapPawns(Pawn firstPawn, Pawn secondPawn) {}
+    public void swapPawns(Pawn ownPawn, Pawn oppPawn) {}
     public void activateSlide(StartSlideSquare slideStart) {}
     public ArrayList<Square> getMainTrack() {return mainTrack;}
 }
